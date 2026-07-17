@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <form>
+      <h1>Temperature conversion:</h1>
+      <input type="number" id="textbox" value="0"><br>
+
+      <input type="radio" id="tofar" name="unit">
+      <label for="tofar">Celsius to Fahrenheit</label><br>
+
+      <input type="radio" id="tocel" name="unit">
+      <label for="tocel">Fahrenheit to Celsius</label><br>
+
+      <button class="btn-neon" type="button" onclick="convert()">Submit</button>
+
+      <p class="un" id="res">Select a unit</p>
+    </form>
+  </body>
+</html>
+<script src="script.js"></script>
